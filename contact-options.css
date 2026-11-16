@@ -3,7 +3,7 @@
 
 .contact-options {
   display:grid;
-  grid-template-columns:repeat(2, minmax(0, 1fr));
+  grid-template-columns:repeat(3, minmax(0, 1fr));
   gap:18px;
   padding-top:0;
   background:var(--cream);
@@ -26,6 +26,11 @@
 .contact-person span { color:#cad993; font-size:11px; font-weight:700; letter-spacing:1.6px; text-transform:uppercase; }
 .contact-person b { font-family:"Playfair Display",serif; font-size:22px; }
 .contact-person i { color:#d4a66a; font-family:"DM Sans",sans-serif; font-size:24px; font-style:normal; margin-left:9px; }
+.contact-person small { color:#d4ddd2; font-size:12px; line-height:1.5; }
+.contact-person-unavailable { background:#eeeae2; border:1px solid #e1d9cc; color:#58635a; cursor:not-allowed; }
+.contact-person-unavailable span { color:#8a6b46; }
+.contact-person-unavailable small { color:#6f756e; }
+.contact-person-unavailable:hover { background:#eeeae2; transform:none; }
 
 @media(max-width:800px) {
   .contact-options { grid-template-columns:1fr; padding-top:0; }
